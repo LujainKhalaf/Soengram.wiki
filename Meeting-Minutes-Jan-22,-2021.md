@@ -1,4 +1,3 @@
-# Meeting Minutes
 ## Meeting Information
 **Meeting Date/Time:** Jan 22, 2021  
 **Meeting Purpose:** Meeting to setup the git repo  
