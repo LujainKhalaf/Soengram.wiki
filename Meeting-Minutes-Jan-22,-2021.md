@@ -10,9 +10,10 @@
 - Assign first tasks (readme updates)
 
 ## Action Items
-| Done? | Item | Responsible | Due Date |
-| ---- | ---- | ---- | ---- |
-| | item | who | due_date |
+| Item | Responsible | Due Date |
+| ---- | ---- | ---- |
+| Write basic git command docs | @jason-gerard | n/a |
+| Add name to contributor section of readme | @everyone | n/a |
 
 ## Other Notes & Information
 N/A
