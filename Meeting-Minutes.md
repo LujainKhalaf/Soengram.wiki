@@ -19,3 +19,26 @@
 
 ### Other Notes & Information
 N/A
+
+---
+
+## January 29, 2021
+
+**Time:** 6:00pm - 7:00pm  
+**Purpose:** Finish up sprint 1 tasks  
+**Location:** Online - Discord  
+**Note Taker:** @jason-gerard  
+
+### Agenda Items
+
+- Finish grooming user stories (3 epics)
+- Get everyone familiar with git work flow
+- Get everyone to make their first commit
+
+### Action Items
+| Item | Responsible | Due Date |
+| ---- | ---- | ---- |
+|  |  |  |
+
+### Other Notes & Information
+N/A
