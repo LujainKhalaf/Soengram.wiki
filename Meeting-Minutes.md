@@ -1,3 +1,24 @@
+## Feb 1, 2021
+
+**Time:** 6:30pm - 7:00pm  
+**Purpose:** Final review of sprint 1 tasks  
+**Location:** Online - Discord  
+**Note Taker:** @jason-gerard  
+
+### Agenda Items
+
+- Approve final changes for sprint 1
+
+### Action Items
+| Item | Responsible | Due Date |
+| ---- | ---- | ---- |
+|  |  |  |
+
+### Other Notes & Information
+N/A
+
+---
+
 ## January 29, 2021
 
 **Time:** 6:00pm - 7:00pm  
