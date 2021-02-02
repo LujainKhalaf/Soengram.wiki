@@ -1,6 +1,6 @@
 ## Feb 1, 2021
 
-**Time:** 6:30pm - 7:00pm  
+**Time:** 6:30pm - 7:30pm  
 **Purpose:** Final review of sprint 1 tasks  
 **Location:** Online - Discord  
 **Note Taker:** @jason-gerard  
