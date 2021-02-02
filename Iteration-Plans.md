@@ -1,6 +1,6 @@
 ### Sprint 1
 
-- [Iteration Plane](../issues/14)
+- [Iteration Plan](../issues/14)
 - [TA Evaluation](../issues/15)
 
 ### Sprint 2
