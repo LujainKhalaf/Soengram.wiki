@@ -8,6 +8,9 @@
 ### Agenda Items
 
 - Approve final changes for sprint 1
+- Add a few sub user stories to start work on the next sprint
+- Decide the design of the application
+- Decide on the name of the application
 
 ### Action Items
 | Item | Responsible | Due Date |
