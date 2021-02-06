@@ -1,3 +1,27 @@
+## Feb 5, 2021
+
+**Time:** 7:30pm - 8:30pm  
+**Purpose:** Final review of sprint 1 tasks  
+**Location:** Online - Discord  
+**Note Taker:** @jason-gerard  
+
+### Agenda Items
+
+- Update stories, epics, and tasks
+- Add CI pipeline
+- Start pointing stories
+- Add risk to stories
+
+### Action Items
+| Item | Responsible | Due Date |
+| ---- | ---- | ---- |
+|  |  |  |
+
+### Other Notes & Information
+N/A
+
+---
+
 ## Feb 1, 2021
 
 **Time:** 6:30pm - 7:30pm  
