@@ -1,7 +1,30 @@
+## Feb 8, 2021
+
+**Time:** 6:30pm - 7:45pm
+**Purpose:** Discuss work for sprint 2
+**Location:** Online - Discord  
+**Note Taker:** @jason-gerard  
+
+### Agenda Items
+
+- Finish pointing stories
+- Add risk and priority to user stories
+- Assign tickets to everyone
+
+### Action Items
+| Item | Responsible | Due Date |
+| ---- | ---- | ---- |
+|  |  |  |
+
+### Other Notes & Information
+N/A
+
+---
+
 ## Feb 5, 2021
 
 **Time:** 7:30pm - 8:30pm  
-**Purpose:** Final review of sprint 1 tasks  
+**Purpose:** Plan for sprint 2
 **Location:** Online - Discord  
 **Note Taker:** @jason-gerard  
 
@@ -49,7 +72,7 @@ N/A
 ## January 29, 2021
 
 **Time:** 6:00pm - 7:00pm  
-**Purpose:** Finish up sprint 1 tasks  
+**Purpose:** Finish up sprint 1 tasks
 **Location:** Online - Discord  
 **Note Taker:** @jason-gerard  
 
