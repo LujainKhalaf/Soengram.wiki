@@ -1,3 +1,26 @@
+## Feb 15, 2021
+
+**Time:** 6:30pm - 7:45pm
+**Purpose:** Standup meeting (Scrum)
+**Location:** Online - Discord  
+**Note Taker:** @jason-gerard  
+
+### Agenda Items
+
+- Pre-planning sprint 3
+- Assign final tasks that need to be finished for sprint 3
+- Cover sprint 2 expectation guideline to make sure everything is finished
+
+### Action Items
+| Item | Responsible | Due Date |
+| ---- | ---- | ---- |
+|  |  |  |
+
+### Other Notes & Information
+N/A
+
+---
+
 ## Feb 12, 2021
 
 **Time:** 6:30pm - 7:45pm
