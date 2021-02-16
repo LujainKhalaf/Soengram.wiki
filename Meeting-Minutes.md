@@ -1,3 +1,25 @@
+## Feb 12, 2021
+
+**Time:** 6:30pm - 7:45pm
+**Purpose:** Standup meeting (Scrum)
+**Location:** Online - Discord  
+**Note Taker:** @jason-gerard  
+
+### Agenda Items
+
+- Get status updates on everyone
+- See if anyone needs help or is blocked with their current tasks
+
+### Action Items
+| Item | Responsible | Due Date |
+| ---- | ---- | ---- |
+|  |  |  |
+
+### Other Notes & Information
+N/A
+
+---
+
 ## Feb 8, 2021
 
 **Time:** 6:30pm - 7:45pm
