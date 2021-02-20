@@ -1,7 +1,7 @@
 ## Feb 19, 2021
 
-**Time:** 6:30pm - 7:15pm
-**Purpose:** Standup meeting (Scrum)
+**Time:** 6:30pm - 7:15pm  
+**Purpose:** Standup meeting (Scrum)  
 **Location:** Online - Discord  
 **Note Taker:** @jason-gerard  
 
@@ -29,8 +29,8 @@
 
 ## Feb 15, 2021
 
-**Time:** 6:30pm - 7:45pm
-**Purpose:** Standup meeting (Scrum)
+**Time:** 6:30pm - 7:45pm  
+**Purpose:** Standup meeting (Scrum)  
 **Location:** Online - Discord  
 **Note Taker:** @jason-gerard  
 
@@ -52,8 +52,8 @@ N/A
 
 ## Feb 12, 2021
 
-**Time:** 6:30pm - 7:45pm
-**Purpose:** Standup meeting (Scrum)
+**Time:** 6:30pm - 7:45pm  
+**Purpose:** Standup meeting (Scrum)  
 **Location:** Online - Discord  
 **Note Taker:** @jason-gerard  
 
@@ -74,10 +74,10 @@ N/A
 
 ## Feb 8, 2021
 
-**Time:** 6:30pm - 7:45pm
-**Purpose:** Discuss work for sprint 2
+**Time:** 6:30pm - 7:45pm  
+**Purpose:** Discuss work for sprint 2  
 **Location:** Online - Discord  
-**Note Taker:** @jason-gerard  
+**Note Taker:** @jason-gerard 
 
 ### Agenda Items
 
@@ -98,7 +98,7 @@ N/A
 ## Feb 5, 2021
 
 **Time:** 7:30pm - 8:30pm  
-**Purpose:** Plan for sprint 2
+**Purpose:** Plan for sprint 2  
 **Location:** Online - Discord  
 **Note Taker:** @jason-gerard  
 
