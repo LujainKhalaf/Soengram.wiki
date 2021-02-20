@@ -1,3 +1,32 @@
+## Feb 19, 2021
+
+**Time:** 6:30pm - 7:15pm
+**Purpose:** Standup meeting (Scrum)
+**Location:** Online - Discord  
+**Note Taker:** @jason-gerard  
+
+### Agenda Items
+
+- Discuss plan for next week since the deadline was extended
+- Make sure everyone is aligned on work for sprint 3
+- Discuss sprint 4 feature ideas
+
+### Action Items
+| Item | Responsible | Due Date |
+| ---- | ---- | ---- |
+|  |  |  |
+
+### Other Notes & Information
+
+### Extra feature idea
+1. Likes on pictures and comments
+2. Explore page w/ user searching
+3. Direct messaging (web sockets)
+4. Private / public account (access control)
+
+---
+
+
 ## Feb 15, 2021
 
 **Time:** 6:30pm - 7:45pm
