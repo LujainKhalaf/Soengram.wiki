@@ -1,3 +1,24 @@
+## Feb 26, 2021
+
+**Time:** 6:15pm - 6:45pm  
+**Purpose:** Sprint 3 planning  
+**Location:** Online - Discord  
+**Note Taker:** @jason-gerard  
+
+### Agenda Items
+
+- Assign tasks for sprint 3
+- Go over expectations for acceptance tests
+
+### Action Items
+| Item | Responsible | Due Date |
+| ---- | ---- | ---- |
+|  |  |  |
+
+### Other Notes & Information
+
+---
+
 ## Feb 19, 2021
 
 **Time:** 6:30pm - 7:15pm  
