@@ -1,3 +1,24 @@
+## Mar 12, 2021
+
+**Time:** 6:30pm - 7pm  
+**Purpose:** Standup meeting (Scrum)  
+**Location:** Online - Discord  
+**Note Taker:** @jason-gerard  
+
+### Agenda Items
+
+- Review everyones progress on sprint 3
+- Discuss sprint 4 grading scheme
+
+### Action Items
+| Item | Responsible | Due Date |
+| ---- | ---- | ---- |
+|  |  |  |
+
+### Other Notes & Information
+
+---
+
 ## Feb 26, 2021
 
 **Time:** 6:15pm - 6:45pm  
