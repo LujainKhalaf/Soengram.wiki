@@ -10,8 +10,8 @@
 
 ### Sprint 3
 
-- Iteration Plan: **TBD**
-- TA Evaluation: **TBD**
+- [Iteration Plan](../issues/151)
+- [TA Evaluation](../issues/152)
 
 ### Sprint 4
 
