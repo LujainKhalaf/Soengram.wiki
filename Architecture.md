@@ -1,5 +1,3 @@
-# Architecture
-
 ## Overview
 
 This project is based on a modified MVC pattern. Between the controller and the model we have a service layer which is responsible for low level input validation and business logic independent of the model. An example of this business logic would be file system access for reading / writing images to the servers local files system.
