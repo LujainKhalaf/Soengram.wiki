@@ -11,3 +11,5 @@ It is important to note the hierarchy as there are some conflicting rules betwee
 We follow the naming conventions in the Google Python Style Guide seen here https://google.github.io/styleguide/pyguide.html#316-naming
 
 The architecture of our project then uses the naming conventions to establish certain directories and file / module names in order to make navigation and additions easy. Some examples are controllers are found inside the `./app/controllers` directory and then a corresponding controller would be called `auth_controller.py`
+
+For our CSS classes and ids we follow BEM http://getbem.com/introduction/ which allows us to organize our css, keep names descriptive, and reduce name space pollution.
