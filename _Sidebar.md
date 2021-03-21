@@ -4,6 +4,6 @@
 - [[Meeting Minutes]]
 
 
-**Software Architecture**
+**Project Technical Details**
 
 - [[Architecture]]
