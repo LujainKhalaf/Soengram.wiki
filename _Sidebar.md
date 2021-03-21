@@ -7,3 +7,4 @@
 **Project Technical Details**
 
 - [[Architecture]]
+- [[Coding Styles and Naming Conventions]]
