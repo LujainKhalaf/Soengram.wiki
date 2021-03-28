@@ -15,5 +15,5 @@
 
 ### Sprint 4
 
-- Iteration Plan: **TBD**
-- TA Evaluation: **TBD**
+- [Iteration Plan](../issues/165)
+- [TA Evaluation](../issues/164)
