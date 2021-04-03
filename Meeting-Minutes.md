@@ -1,3 +1,46 @@
+## Apr 3, 2021
+
+**Time:** 3:00pm - 3:30pm  
+**Purpose:** Presentation Discussion  
+**Location:** Online - Discord  
+**Note Taker:** @jason-gerard  
+
+### Agenda Items
+
+- Decide to do a live or recorded demo + presentation
+- Assign slides for people to work on
+- Decide who does the presentation
+
+### Action Items
+| Item | Responsible | Due Date |
+| ---- | ---- | ---- |
+|  |  |  |
+
+### Other Notes & Information
+
+---
+
+## Mar 19, 2021
+
+**Time:** 7:00pm - 7:30pm  
+**Purpose:** Standup meeting (Scrum)  
+**Location:** Online - Discord  
+**Note Taker:** @jason-gerard  
+
+### Agenda Items
+
+- Team updates on progress
+- Discuss testing plan
+
+### Action Items
+| Item | Responsible | Due Date |
+| ---- | ---- | ---- |
+|  |  |  |
+
+### Other Notes & Information
+
+---
+
 ## Mar 12, 2021
 
 **Time:** 6:30pm - 7pm  
