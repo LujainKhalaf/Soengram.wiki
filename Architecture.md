@@ -20,3 +20,6 @@ The model layer acts as the api for our database related business logic. The pro
 
 ## Block Diagram
 ![alt text](https://raw.githubusercontent.com/LujainKhalaf/Soengram/main/soengram-block-diagram.png "Block diagram")
+
+## UML Diagram
+![alt text](https://raw.githubusercontent.com/LujainKhalaf/Soengram/main/soengram-uml-diagram.png "UML diagram")
